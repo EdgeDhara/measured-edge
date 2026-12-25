@@ -1,0 +1,11 @@
+=== 2026-12-22T07:28:28Z repeat 1 configs/T01_mobilenetv2_ort_fp32.json threads 4
+Idling 60s before the run...
+Idle done at 45.75 C (target 50 C, reached=True)
+Saved results/raw/20261222-073029_pi5_mobilenetv2-224_onnxruntime_fp32_t4_active-cooler.json
+median 14.6673 ms | p95 18.6758 ms | 66.6419/s | n=3998 | max temp 86.45 C | min freq 1500.0 MHz | throttled throttled=0xe0000
+=== 2026-12-22T07:30:29Z repeat 1 configs/T01_mobilenetv2_ort_fp32.json threads 1
+Idling 60s before the run...
+Idle done at 47.4 C (target 50 C, reached=True)
+Saved results/raw/20261222-073230_pi5_mobilenetv2-224_onnxruntime_fp32_t1_active-cooler.json
+median 33.4319 ms | p95 47.8262 ms | 27.1868/s | n=1631 | max temp 82.6 C | min freq 2311.0 MHz | throttled throttled=0xe0000
+=== STOPPED BY CLAUDE 2026-12-22T07:32:35Z: cooler contact suspect

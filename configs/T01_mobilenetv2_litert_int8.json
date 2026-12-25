@@ -1,0 +1,22 @@
+{
+  "test_id": "T01",
+  "board": "set-with--board",
+  "cooling": "set-with--cooling",
+  "ambient_c": null,
+  "idle_s": 60,
+  "idle_until_c": 50,
+  "idle_max_s": 600,
+  "warmup_iters": 20,
+  "min_iters": 200,
+  "min_seconds": 60,
+  "threads": 4,
+  "description": "MobileNetV2 image classification, LiteRT CPU (XNNPACK), INT8, batch 1, 224x224.",
+  "model_name": "mobilenetv2-224",
+  "model_path": "models/mobilenetv2_int8_cal.tflite",
+  "backend": "litert",
+  "precision": "int8",
+  "options": {},
+  "model_source": "torchvision MobileNet_V2_Weights.IMAGENET1K_V1, INT8 made with scripts/int8_calibrate_eval.py (litert-torch 0.11.1, torch 2.14.1): full-integer PT2E per-channel symmetric, calibrated on 300 Open Images V4 validation photos (CC BY 2.0, seed 2026). Agreement with FP32 on 1000 other photos: top-1 80.9% (95% CI 78.4-83.2), FP32 top-1 in INT8 top-5 98.4%, top-1 95.7% when FP32 prob >= 0.5 (results/accuracy/20261221_T01_mobilenetv2_int8_agreement.json). Replaces the 2026-12-16 random-calibration model (sha 443a27d1..., top-1 agreement 10.4%).",
+  "model_sha256": "d6289575bab0f5e3e3aa746a428366c5bbea8a311a5c1524a8733ec2f455b097",
+  "notes": "Calibrated INT8 (v2, 2026-12-22)"
+}

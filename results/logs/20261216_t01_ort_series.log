@@ -1,0 +1,25 @@
+=== 2026-12-16T03:18:36Z repeat 1 threads 4
+Idling 120s before the run...
+Saved results/raw/20261216-032137_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air.json
+median 15.208 ms | p95 19.1216 ms | 62.0522/s | n=3722 | max temp 87.0 C | min freq 1500.0 MHz | throttled throttled=0xe0008
+=== 2026-12-16T03:21:37Z repeat 1 threads 1
+Idling 120s before the run...
+Saved results/raw/20261216-032438_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air.json
+median 33.4182 ms | p95 33.5613 ms | 29.9104/s | n=1795 | max temp 74.35 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== 2026-12-16T03:24:38Z repeat 2 threads 4
+Idling 120s before the run...
+Saved results/raw/20261216-032738_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air.json
+median 15.7408 ms | p95 19.2948 ms | 59.4133/s | n=3564 | max temp 87.55 C | min freq 1500.0 MHz | throttled throttled=0xe0006
+=== 2026-12-16T03:27:38Z repeat 2 threads 1
+Idling 120s before the run...
+Saved results/raw/20261216-033039_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air.json
+median 33.3944 ms | p95 33.5407 ms | 29.929/s | n=1796 | max temp 77.65 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== 2026-12-16T03:30:40Z repeat 3 threads 4
+Idling 120s before the run...
+Saved results/raw/20261216-033340_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air.json
+median 15.6496 ms | p95 19.1923 ms | 59.6719/s | n=3579 | max temp 87.55 C | min freq 1500.0 MHz | throttled throttled=0xe0008
+=== 2026-12-16T03:33:40Z repeat 3 threads 1
+Idling 120s before the run...
+Saved results/raw/20261216-033641_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air.json
+median 33.482 ms | p95 33.7147 ms | 29.845/s | n=1791 | max temp 76.0 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== SERIES DONE 2026-12-16T03:36:41Z

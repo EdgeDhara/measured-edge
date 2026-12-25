@@ -1,0 +1,103 @@
+=== 2026-12-16T05:00:00Z repeat 1 configs/T01_mobilenetv2_ort_fp32.json threads 4
+Idling 60s before the run...
+Idle done at 49.05 C (target 50 C, reached=True)
+Saved results/raw/20261216-050201_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air.json
+median 15.462 ms | p95 19.3001 ms | 60.7899/s | n=3646 | max temp 87.0 C | min freq 1500.0 MHz | throttled throttled=0xe0006
+=== 2026-12-16T05:02:01Z repeat 1 configs/T01_mobilenetv2_ort_fp32.json threads 1
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-050702_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air.json
+median 33.475 ms | p95 33.6502 ms | 29.8615/s | n=1792 | max temp 73.25 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== 2026-12-16T05:07:02Z repeat 1 configs/T01_mobilenetv2_litert_fp32.json threads 4
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-051142_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air.json
+median 10.7856 ms | p95 12.6162 ms | 88.0414/s | n=5280 | max temp 87.55 C | min freq 1500.0 MHz | throttled throttled=0xe0006
+=== 2026-12-16T05:11:43Z repeat 1 configs/T01_mobilenetv2_litert_fp32.json threads 1
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-051618_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air.json
+median 22.1425 ms | p95 22.2468 ms | 45.1365/s | n=2708 | max temp 77.65 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== 2026-12-16T05:16:18Z repeat 1 configs/T01_mobilenetv2_litert_int8.json threads 4
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-052153_pi5_mobilenetv2-224_litert_int8_t4_none-open-air.json
+median 3.3961 ms | p95 4.7766 ms | 267.9197/s | n=16056 | max temp 87.55 C | min freq 1500.0 MHz | throttled throttled=0xe0006
+=== 2026-12-16T05:21:54Z repeat 1 configs/T01_mobilenetv2_litert_int8.json threads 1
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-052644_pi5_mobilenetv2-224_litert_int8_t1_none-open-air.json
+median 10.1662 ms | p95 10.213 ms | 98.3138/s | n=5896 | max temp 71.05 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== 2026-12-16T05:26:44Z repeat 2 configs/T01_mobilenetv2_ort_fp32.json threads 4
+Idling 60s before the run...
+Idle done at 49.05 C (target 50 C, reached=True)
+Saved results/raw/20261216-053035_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air.json
+median 15.4625 ms | p95 19.2014 ms | 60.6077/s | n=3635 | max temp 87.0 C | min freq 1500.0 MHz | throttled throttled=0xe0006
+=== 2026-12-16T05:30:35Z repeat 2 configs/T01_mobilenetv2_ort_fp32.json threads 1
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-053711_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air.json
+median 33.4126 ms | p95 33.5518 ms | 29.9178/s | n=1795 | max temp 76.55 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== 2026-12-16T05:37:11Z repeat 2 configs/T01_mobilenetv2_litert_fp32.json threads 4
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-054211_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air.json
+median 10.846 ms | p95 12.6518 ms | 87.7007/s | n=5260 | max temp 87.55 C | min freq 1500.0 MHz | throttled throttled=0xe0006
+=== 2026-12-16T05:42:11Z repeat 2 configs/T01_mobilenetv2_litert_fp32.json threads 1
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-054927_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air.json
+median 22.143 ms | p95 22.2632 ms | 45.1288/s | n=2708 | max temp 79.85 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== 2026-12-16T05:49:27Z repeat 2 configs/T01_mobilenetv2_litert_int8.json threads 4
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-055617_pi5_mobilenetv2-224_litert_int8_t4_none-open-air.json
+median 3.408 ms | p95 4.7915 ms | 266.6955/s | n=15983 | max temp 87.0 C | min freq 1500.0 MHz | throttled throttled=0xe0008
+=== 2026-12-16T05:56:17Z repeat 2 configs/T01_mobilenetv2_litert_int8.json threads 1
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-060333_pi5_mobilenetv2-224_litert_int8_t1_none-open-air.json
+median 10.1457 ms | p95 10.2015 ms | 98.4989/s | n=5908 | max temp 71.05 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== 2026-12-16T06:03:33Z repeat 3 configs/T01_mobilenetv2_ort_fp32.json threads 4
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-060823_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air.json
+median 15.5991 ms | p95 19.199 ms | 60.1729/s | n=3610 | max temp 88.1 C | min freq 1500.0 MHz | throttled throttled=0xe0006
+=== 2026-12-16T06:08:24Z repeat 3 configs/T01_mobilenetv2_ort_fp32.json threads 1
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-061509_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air.json
+median 33.3619 ms | p95 33.5119 ms | 29.9626/s | n=1798 | max temp 73.25 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== 2026-12-16T06:15:10Z repeat 3 configs/T01_mobilenetv2_litert_fp32.json threads 4
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-062035_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air.json
+median 10.9553 ms | p95 12.6229 ms | 87.6638/s | n=5258 | max temp 88.1 C | min freq 1500.0 MHz | throttled throttled=0xe0006
+=== 2026-12-16T06:20:35Z repeat 3 configs/T01_mobilenetv2_litert_fp32.json threads 1
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-062736_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air.json
+median 22.1494 ms | p95 22.2556 ms | 45.1225/s | n=2707 | max temp 79.85 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== 2026-12-16T06:27:36Z repeat 3 configs/T01_mobilenetv2_litert_int8.json threads 4
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-063411_pi5_mobilenetv2-224_litert_int8_t4_none-open-air.json
+median 3.4086 ms | p95 4.8037 ms | 266.7949/s | n=15987 | max temp 87.55 C | min freq 1500.0 MHz | throttled throttled=0xe0008
+=== 2026-12-16T06:34:11Z repeat 3 configs/T01_mobilenetv2_litert_int8.json threads 1
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Idling 60s before the run...
+Idle done at 49.6 C (target 50 C, reached=True)
+Saved results/raw/20261216-064036_pi5_mobilenetv2-224_litert_int8_t1_none-open-air.json
+median 10.163 ms | p95 10.217 ms | 98.3359/s | n=5898 | max temp 71.6 C | min freq 2400.0 MHz | throttled throttled=0xe0000
+=== MATRIX DONE 2026-12-16T06:40:37Z

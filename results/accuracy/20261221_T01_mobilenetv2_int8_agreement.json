@@ -1,0 +1,88 @@
+{
+ "schema": "edge-ai-bench/accuracy/v1",
+ "timestamp_utc": "2026-12-21T23:48:32+00:00",
+ "test_id": "T01",
+ "model": "mobilenetv2-224 (torchvision IMAGENET1K_V1)",
+ "reference": "PyTorch FP32 top-1 on the same photo (no labels)",
+ "photos": {
+  "source": "Open Images V4 validation, CC BY 2.0, seed 2026 (scripts/fetch_openimages_sample.py)",
+  "calibration": 300,
+  "evaluation": 1000,
+  "preprocessing": "ImageClassification(     crop_size=[224]     resize_size=[256]     mean=[0.485, 0.456, 0.406]     std=[0.229, 0.224, 0.225]     interpolation=InterpolationMode.BILINEAR )"
+ },
+ "int8_calibration": "PT2E per-channel symmetric, 300 calibration photos (disjoint from evaluation)",
+ "versions": {
+  "torch": "2.14.1+cu130",
+  "torchvision": "0.29.2+cpu",
+  "litert_torch": "0.11.1",
+  "runtime": "ai-edge-litert (x86, 2 threads)"
+ },
+ "models": {
+  "litert_fp32": {
+   "path": "mobilenetv2_fp32.tflite",
+   "sha256": "79cc363577a13f91185cb245d88458c5e9c0858f48131cab39bd4ad7a961448e",
+   "n": 1000,
+   "confident_n": 531,
+   "top1_agreement_when_fp32_prob_ge_0.5": 1.0,
+   "top1_agreement_when_fp32_prob_ge_0.5_ci95": [
+    0.9928,
+    1.0
+   ],
+   "top1_agreement": 1.0,
+   "top1_agreement_ci95": [
+    0.9962,
+    1.0
+   ],
+   "ref_top1_in_top5": 1.0,
+   "ref_top1_in_top5_ci95": [
+    0.9962,
+    1.0
+   ],
+   "mean_abs_prob_diff_of_ref_class": 0.0
+  },
+  "litert_int8_cal": {
+   "path": "mobilenetv2_int8_cal.tflite",
+   "sha256": "d6289575bab0f5e3e3aa746a428366c5bbea8a311a5c1524a8733ec2f455b097",
+   "n": 1000,
+   "confident_n": 531,
+   "top1_agreement_when_fp32_prob_ge_0.5": 0.9567,
+   "top1_agreement_when_fp32_prob_ge_0.5_ci95": [
+    0.9358,
+    0.971
+   ],
+   "top1_agreement": 0.809,
+   "top1_agreement_ci95": [
+    0.7835,
+    0.8322
+   ],
+   "ref_top1_in_top5": 0.984,
+   "ref_top1_in_top5_ci95": [
+    0.9742,
+    0.9901
+   ],
+   "mean_abs_prob_diff_of_ref_class": 0.0955
+  },
+  "mobilenetv2_int8.tflite": {
+   "path": "mobilenetv2_int8.tflite",
+   "sha256": "443a27d1e04512969c6fe2b92ec5c2f7588affd0db7cc74e1202aca4d544f821",
+   "n": 1000,
+   "confident_n": 531,
+   "top1_agreement_when_fp32_prob_ge_0.5": 0.0772,
+   "top1_agreement_when_fp32_prob_ge_0.5_ci95": [
+    0.0574,
+    0.1031
+   ],
+   "top1_agreement": 0.104,
+   "top1_agreement_ci95": [
+    0.0866,
+    0.1245
+   ],
+   "ref_top1_in_top5": 0.435,
+   "ref_top1_in_top5_ci95": [
+    0.4046,
+    0.4659
+   ],
+   "mean_abs_prob_diff_of_ref_class": 0.523
+  }
+ }
+}

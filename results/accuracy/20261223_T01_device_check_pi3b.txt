@@ -1,0 +1,3 @@
+2026-12-23 device_check on Pi 3 Model B (ai-edge-litert 2.4.1, 1 thread to avoid the 4-thread under-voltage), 200 eval photos from data/device_check.npz (sha 4d511962):
+mobilenetv2_fp32.tflite (sha 79cc3635): board vs laptop top-1 match 200/200
+mobilenetv2_int8_cal.tflite (sha d6289575): board vs laptop top-1 match 200/200

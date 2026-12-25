@@ -1,0 +1,68 @@
+run_id,status,reason
+20261216-024744_pi5_matmul256_dummy_fp32_t4_none,excluded,"harness check, not a benchmark result"
+20261216-025129_pi5_matmul256_dummy_fp32_t4_none,excluded,"harness check, not a benchmark result"
+20261216-032137_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,superseded: earlier series run before the cool-down rule was added
+20261216-032438_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,superseded: earlier series run before the cool-down rule was added
+20261216-032738_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,superseded: earlier series run before the cool-down rule was added
+20261216-033039_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,superseded: earlier series run before the cool-down rule was added
+20261216-033340_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,superseded: earlier series run before the cool-down rule was added
+20261216-033641_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,superseded: earlier series run before the cool-down rule was added
+20261216-050201_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,ok,
+20261216-050702_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,ok,
+20261216-051142_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,ok,
+20261216-051618_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,ok,
+20261216-052153_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
+20261216-052644_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
+20261216-053035_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,ok,
+20261216-053711_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,ok,
+20261216-054211_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,ok,
+20261216-054927_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,ok,
+20261216-055617_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
+20261216-060333_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
+20261216-060823_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,ok,
+20261216-061509_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,ok,
+20261216-062035_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,ok,
+20261216-062736_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,ok,
+20261216-063411_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
+20261216-064036_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
+20261222-000706_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-001732_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-002833_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-003934_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-005034_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-010135_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-011236_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-012337_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-013437_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-014538_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-015639_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-020739_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-021840_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-022941_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-023757_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-024857_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-025953_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-031053_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
+20261222-073029_pi5_mobilenetv2-224_onnxruntime_fp32_t4_active-cooler,excluded,invalid: cooler had poor contact
+20261222-073230_pi5_mobilenetv2-224_onnxruntime_fp32_t1_active-cooler,excluded,invalid: another program was running during the test
+20261223-015600_pi3b_matmul256_dummy_fp32_t4_shake-enclosure,excluded,"harness check, not a benchmark result"
+20261223-035857_pi3b_matmul256_dummy_fp32_t4_shake-enclosure,excluded,"harness check, not a benchmark result"
+20261223-040118_pi3b_mobilenetv2-224_onnxruntime_fp32_t4_shake-enclosure,ok,
+20261223-040531_pi3b_mobilenetv2-224_onnxruntime_fp32_t1_shake-enclosure,ok,
+20261223-040856_pi3b_mobilenetv2-224_litert_fp32_t4_shake-enclosure,excluded,invalid: under-voltage during the run
+20261223-041342_pi3b_mobilenetv2-224_litert_fp32_t1_shake-enclosure,ok,
+20261223-041834_pi3b_mobilenetv2-224_litert_int8_t4_shake-enclosure,excluded,invalid: under-voltage during the run
+20261223-042913_pi3b_mobilenetv2-224_litert_int8_t1_shake-enclosure,ok,
+20261223-043547_pi3b_mobilenetv2-224_onnxruntime_fp32_t4_shake-enclosure,ok,
+20261223-044655_pi3b_mobilenetv2-224_onnxruntime_fp32_t1_shake-enclosure,ok,
+20261223-045704_pi3b_mobilenetv2-224_litert_fp32_t4_shake-enclosure,excluded,invalid: under-voltage during the run
+20261223-050730_pi3b_mobilenetv2-224_litert_fp32_t1_shake-enclosure,ok,
+20261223-051833_pi3b_mobilenetv2-224_litert_int8_t4_shake-enclosure,ok,
+20261223-052937_pi3b_mobilenetv2-224_litert_int8_t1_shake-enclosure,ok,
+20261223-054041_pi3b_mobilenetv2-224_onnxruntime_fp32_t4_shake-enclosure,ok,
+20261223-055148_pi3b_mobilenetv2-224_onnxruntime_fp32_t1_shake-enclosure,ok,
+20261223-060253_pi3b_mobilenetv2-224_litert_fp32_t4_shake-enclosure,excluded,invalid: under-voltage during the run
+20261223-061359_pi3b_mobilenetv2-224_litert_fp32_t1_shake-enclosure,ok,
+20261223-062501_pi3b_mobilenetv2-224_litert_int8_t4_shake-enclosure,ok,
+20261223-063605_pi3b_mobilenetv2-224_litert_int8_t1_shake-enclosure,ok,
+20261223-064911_pi3b_mobilenetv2-224_litert_int8_t4_shake-enclosure,ok,

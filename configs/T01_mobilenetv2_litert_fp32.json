@@ -1,0 +1,22 @@
+{
+  "test_id": "T01",
+  "board": "set-with--board",
+  "cooling": "set-with--cooling",
+  "ambient_c": null,
+  "idle_s": 60,
+  "idle_until_c": 50,
+  "idle_max_s": 600,
+  "warmup_iters": 20,
+  "min_iters": 200,
+  "min_seconds": 60,
+  "threads": 4,
+  "description": "MobileNetV2 image classification, LiteRT CPU (XNNPACK), FP32, batch 1, 224x224.",
+  "model_name": "mobilenetv2-224",
+  "model_path": "models/mobilenetv2_fp32.tflite",
+  "backend": "litert",
+  "precision": "fp32",
+  "options": {},
+  "model_source": "torchvision MobileNet_V2_Weights.IMAGENET1K_V1, converted with scripts/export_mobilenetv2_litert.py (litert-torch 0.11.1, torch 2.14.1). Matches PyTorch (8/8 top-1, corr 1.0).",
+  "model_sha256": "79cc363577a13f91185cb245d88458c5e9c0858f48131cab39bd4ad7a961448e",
+  "notes": ""
+}

@@ -1,0 +1,7 @@
+=== 2026-12-23T06:38:09Z repeat 1 configs/T01_mobilenetv2_litert_int8.json threads 4
+Idling 60s before the run...
+Idle done at 50.464 C (target 50 C, reached=False)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261223-064911_pi3b_mobilenetv2-224_litert_int8_t4_shake-enclosure.json
+median 31.164 ms | p95 38.7765 ms | 30.2203/s | n=1813 | max temp 82.744 C | min freq 926.0 MHz | throttled throttled=0x70002
+=== MATRIX DONE 2026-12-23T06:49:12Z

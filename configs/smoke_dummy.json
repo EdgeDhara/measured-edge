@@ -1,0 +1,18 @@
+{
+  "test_id": "T00",
+  "description": "Harness smoke test: NumPy 256x256 matrix multiply. Checks timing, temperature and frequency sampling on a new board.",
+  "board": "set-with--board",
+  "model_name": "matmul256",
+  "model_path": null,
+  "backend": "dummy",
+  "precision": "fp32",
+  "threads": 4,
+  "cooling": "set-with--cooling",
+  "ambient_c": null,
+  "idle_s": 0,
+  "warmup_iters": 20,
+  "min_iters": 200,
+  "min_seconds": 20,
+  "options": {"matrix_size": 256},
+  "notes": "Not for publication; harness check only."
+}
