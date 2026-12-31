@@ -10,15 +10,20 @@ MobileNetV2 image classification, one 224 × 224 image at a time. Each figure is
 
 | Board | Runtime | Precision | Threads | Median ms |
 |---|---|---|---|---|
-| Raspberry Pi 5 (4 GB, no cooler) | LiteRT | FP32 | 4 | 10.85 |
-| Raspberry Pi 5 (4 GB, no cooler) | ONNX Runtime | FP32 | 4 | 15.46 |
+| Raspberry Pi 5 (4 GB, no cooler) | LiteRT | INT8 | 4 | 3.34 |
+| Raspberry Pi 5 (4 GB, no cooler) | LiteRT | FP32 | 4 | 10.72 |
+| Raspberry Pi 5 (4 GB, no cooler) | ONNX Runtime | FP32 | 4 | 15.35 |
+| Raspberry Pi 4 Model B (small heatsink) | LiteRT | INT8 | 4 | 16.89 |
+| Raspberry Pi 4 Model B (small heatsink) | LiteRT | FP32 | 4 | 38.87 |
+| Raspberry Pi 4 Model B (small heatsink) | ONNX Runtime | FP32 | 4 | 56.47 |
 | Raspberry Pi 3 Model B (in an enclosure) | LiteRT | INT8 | 4 | 31.21 |
 | Raspberry Pi 3 Model B (in an enclosure) | ONNX Runtime | FP32 | 4 | 101.31 |
 
-All four settings hit the board's heat limit during the one-minute runs. For the full tables, with p95, temperature and throttling:
+The Pi 3 and Pi 5 hit their heat limits during these one-minute runs. The Pi 4 didn't. For the full tables, with p95, temperature and throttling:
 
 ```bash
 python scripts/summarise.py --test T01 --board pi5 --md
+python scripts/summarise.py --test T01 --board pi4b --md
 python scripts/summarise.py --test T01 --board pi3b --md
 ```
 

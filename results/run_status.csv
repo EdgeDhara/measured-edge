@@ -7,22 +7,22 @@ run_id,status,reason
 20261216-033039_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,superseded: earlier series run before the cool-down rule was added
 20261216-033340_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,superseded: earlier series run before the cool-down rule was added
 20261216-033641_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,superseded: earlier series run before the cool-down rule was added
-20261216-050201_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,ok,
-20261216-050702_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,ok,
-20261216-051142_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,ok,
-20261216-051618_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,ok,
+20261216-050201_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
+20261216-050702_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
+20261216-051142_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
+20261216-051618_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
 20261216-052153_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
 20261216-052644_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
-20261216-053035_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,ok,
-20261216-053711_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,ok,
-20261216-054211_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,ok,
-20261216-054927_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,ok,
+20261216-053035_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
+20261216-053711_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
+20261216-054211_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
+20261216-054927_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
 20261216-055617_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
 20261216-060333_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
-20261216-060823_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,ok,
-20261216-061509_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,ok,
-20261216-062035_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,ok,
-20261216-062736_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,ok,
+20261216-060823_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
+20261216-061509_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
+20261216-062035_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
+20261216-062736_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,excluded,replaced: all settings repeated in a full session on the replacement board (results agree within 1.2%)
 20261216-063411_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
 20261216-064036_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,excluded,withdrawn: INT8 model was calibrated on random inputs and matched FP32 top-1 on only 10.4% of 1000 photos
 20261222-000706_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,excluded,"not used: warm session, most runs started above the 50 C idle target and one setting varied by 10%"
@@ -66,3 +66,59 @@ run_id,status,reason
 20261223-062501_pi3b_mobilenetv2-224_litert_int8_t4_shake-enclosure,ok,
 20261223-063605_pi3b_mobilenetv2-224_litert_int8_t1_shake-enclosure,ok,
 20261223-064911_pi3b_mobilenetv2-224_litert_int8_t4_shake-enclosure,ok,
+20261230-015941_pi5_matmul256_dummy_fp32_t4_none-open-air,excluded,"harness check, not a benchmark result"
+20261230-100710_pi4b_matmul256_dummy_fp32_t4_small-heatsink,excluded,"harness check, not a benchmark result"
+20261230-102007_pi4b_mobilenetv2-224_onnxruntime_fp32_t4_small-heatsink,ok,
+20261230-102521_pi4b_mobilenetv2-224_onnxruntime_fp32_t1_small-heatsink,ok,
+20261230-102828_pi4b_mobilenetv2-224_litert_fp32_t4_small-heatsink,ok,
+20261230-103231_pi4b_mobilenetv2-224_litert_fp32_t1_small-heatsink,ok,
+20261230-103742_pi4b_mobilenetv2-224_litert_int8_t4_small-heatsink,ok,
+20261230-104344_pi4b_mobilenetv2-224_litert_int8_t1_small-heatsink,ok,
+20261230-104701_pi4b_mobilenetv2-224_onnxruntime_fp32_t4_small-heatsink,ok,
+20261230-105430_pi4b_mobilenetv2-224_onnxruntime_fp32_t1_small-heatsink,ok,
+20261230-105812_pi4b_mobilenetv2-224_litert_fp32_t4_small-heatsink,ok,
+20261230-110649_pi4b_mobilenetv2-224_litert_fp32_t1_small-heatsink,ok,
+20261230-111050_pi4b_mobilenetv2-224_litert_int8_t4_small-heatsink,ok,
+20261230-111618_pi4b_mobilenetv2-224_litert_int8_t1_small-heatsink,ok,
+20261230-112020_pi4b_mobilenetv2-224_onnxruntime_fp32_t4_small-heatsink,ok,
+20261230-112708_pi4b_mobilenetv2-224_onnxruntime_fp32_t1_small-heatsink,ok,
+20261230-113100_pi4b_mobilenetv2-224_litert_fp32_t4_small-heatsink,ok,
+20261230-113713_pi4b_mobilenetv2-224_litert_fp32_t1_small-heatsink,ok,
+20261230-114109_pi4b_mobilenetv2-224_litert_int8_t4_small-heatsink,ok,
+20261230-114716_pi4b_mobilenetv2-224_litert_int8_t1_small-heatsink,ok,
+20261230-200647_pi4b_mobilenetv2-224_onnxruntime_fp32_t3_small-heatsink,ok,
+20261230-200654_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,ok,
+20261230-200955_pi4b_mobilenetv2-224_onnxruntime_fp32_t2_small-heatsink,ok,
+20261230-201312_pi4b_mobilenetv2-224_litert_fp32_t3_small-heatsink,ok,
+20261230-201709_pi4b_mobilenetv2-224_litert_fp32_t2_small-heatsink,ok,
+20261230-201755_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,ok,
+20261230-202040_pi4b_mobilenetv2-224_litert_int8_t3_small-heatsink,ok,
+20261230-202401_pi4b_mobilenetv2-224_litert_int8_t2_small-heatsink,ok,
+20261230-202431_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,ok,
+20261230-202729_pi4b_mobilenetv2-224_onnxruntime_fp32_t3_small-heatsink,ok,
+20261230-203017_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,ok,
+20261230-203021_pi4b_mobilenetv2-224_onnxruntime_fp32_t2_small-heatsink,ok,
+20261230-203223_pi4b_mobilenetv2-224_litert_fp32_t3_small-heatsink,ok,
+20261230-203247_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,ok,
+20261230-203435_pi4b_mobilenetv2-224_litert_fp32_t2_small-heatsink,ok,
+20261230-203656_pi4b_mobilenetv2-224_litert_int8_t3_small-heatsink,ok,
+20261230-203708_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,ok,
+20261230-203928_pi4b_mobilenetv2-224_litert_int8_t2_small-heatsink,ok,
+20261230-204033_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,ok,
+20261230-204140_pi4b_mobilenetv2-224_onnxruntime_fp32_t3_small-heatsink,ok,
+20261230-204343_pi4b_mobilenetv2-224_onnxruntime_fp32_t2_small-heatsink,ok,
+20261230-204530_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,ok,
+20261230-204600_pi4b_mobilenetv2-224_litert_fp32_t3_small-heatsink,ok,
+20261230-204750_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,ok,
+20261230-204802_pi4b_mobilenetv2-224_litert_fp32_t2_small-heatsink,ok,
+20261230-205003_pi4b_mobilenetv2-224_litert_int8_t3_small-heatsink,ok,
+20261230-205204_pi4b_mobilenetv2-224_litert_int8_t2_small-heatsink,ok,
+20261230-205236_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,ok,
+20261230-205441_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,ok,
+20261230-205827_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,ok,
+20261230-210153_pi5_mobilenetv2-224_onnxruntime_fp32_t4_none-open-air,ok,
+20261230-210514_pi5_mobilenetv2-224_onnxruntime_fp32_t1_none-open-air,ok,
+20261230-210744_pi5_mobilenetv2-224_litert_fp32_t4_none-open-air,ok,
+20261230-211220_pi5_mobilenetv2-224_litert_fp32_t1_none-open-air,ok,
+20261230-211500_pi5_mobilenetv2-224_litert_int8_t4_none-open-air,ok,
+20261230-211926_pi5_mobilenetv2-224_litert_int8_t1_none-open-air,ok,
