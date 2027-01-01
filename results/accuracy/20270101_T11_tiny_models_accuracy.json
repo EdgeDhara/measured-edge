@@ -1,0 +1,26 @@
+{
+ "what": "Top-1 accuracy of the MLPerf Tiny INT8 models on real data, LiteRT 2.4.1 on a PC",
+ "models": {
+  "ic": {
+   "data": "CIFAR-10 test set",
+   "n": 10000,
+   "correct": 8697,
+   "accuracy": 0.8697,
+   "model_sha256": "3c002613d1b2475eb51dd78dfb85a546c8ae658dee71cf6ade43b022fe205415"
+  },
+  "vww": {
+   "data": "COCO 2017 photos from the MLPerf Tiny list, first 100 per class",
+   "n": 200,
+   "correct": 167,
+   "accuracy": 0.835,
+   "model_sha256": "597a384c8c2c8a1276f04702f25013b7838f2f814f1ca7c174d295b73e3d6b7b"
+  },
+  "kws": {
+   "data": "speech_commands_test_set_v0.02",
+   "n": 4890,
+   "correct": 4492,
+   "accuracy": 0.9186,
+   "model_sha256": "aeea436800704fce17b17292e4412630ad856e9d777c044c64ef748a880bd0ae"
+  }
+ }
+}

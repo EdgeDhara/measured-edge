@@ -1,0 +1,9 @@
+build*/
+managed_components/
+sdkconfig
+sdkconfig.old
+main/models/
+main/real/
+real_inputs.npz
+firmware/
+*.log

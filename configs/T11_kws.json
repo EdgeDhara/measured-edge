@@ -1,0 +1,22 @@
+{
+  "test_id": "T11",
+  "board": "set-with--board",
+  "cooling": "set-with--cooling",
+  "ambient_c": null,
+  "idle_s": 60,
+  "idle_until_c": 50,
+  "idle_max_s": 600,
+  "warmup_iters": 20,
+  "min_iters": 200,
+  "min_seconds": 60,
+  "threads": 1,
+  "description": "Keyword spotting, 12 classes, 49x10 input (MLPerf Tiny reference model), INT8, batch 1.",
+  "model_name": "ds-cnn-kws",
+  "model_path": "models/tiny/kws.tflite",
+  "backend": "litert",
+  "precision": "int8",
+  "options": {},
+  "model_source": "github.com/mlcommons/tiny, benchmark/training/keyword_spotting/trained_models/kws_ref_model.tflite (Apache-2.0)",
+  "model_sha256": "aeea436800704fce17b17292e4412630ad856e9d777c044c64ef748a880bd0ae",
+  "notes": "Same model file as the ESP32 test in esp32/. Timed from Python, so each time includes a few microseconds of call overhead."
+}

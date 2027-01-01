@@ -1,0 +1,146 @@
+COOL ENOUGH 2026-12-31T20:24:37
+=== 2026-12-31T07:24:37Z repeat 1 configs/T11_kws.json threads 1
+Idling 60s before the run...
+Idle done at 49.173 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-072638_pi4b_ds-cnn-kws_litert_int8_t1_small-heatsink.json
+median 0.9239 ms | p95 0.9361 ms | 1077.5756/s | n=64490 | max temp 57.939 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T07:26:38Z repeat 1 configs/T11_kws.json threads 4
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-073004_pi4b_ds-cnn-kws_litert_int8_t4_small-heatsink.json
+median 0.4463 ms | p95 0.5121 ms | 2225.7267/s | n=132791 | max temp 66.218 C | min freq 700.2 MHz | throttled throttled=0x0
+=== 2026-12-31T07:30:05Z repeat 1 configs/T11_vww.json threads 1
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-073910_pi4b_mobilenetv1-025-vww_litert_int8_t1_small-heatsink.json
+median 1.6859 ms | p95 1.7182 ms | 591.1032/s | n=35385 | max temp 57.939 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T07:39:11Z repeat 1 configs/T11_vww.json threads 4
+Idling 60s before the run...
+Idle done at 49.173 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-074451_pi4b_mobilenetv1-025-vww_litert_int8_t4_small-heatsink.json
+median 1.0924 ms | p95 1.2223 ms | 912.3744/s | n=54465 | max temp 65.244 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T07:44:52Z repeat 1 configs/T11_ic.json threads 1
+Idling 60s before the run...
+Idle done at 48.686 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-075532_pi4b_resnet8-cifar10_litert_int8_t1_small-heatsink.json
+median 1.9355 ms | p95 1.9514 ms | 516.2029/s | n=30929 | max temp 57.939 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T07:55:33Z repeat 1 configs/T11_ic.json threads 4
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-080303_pi4b_resnet8-cifar10_litert_int8_t4_small-heatsink.json
+median 0.7387 ms | p95 0.8126 ms | 1339.6844/s | n=80069 | max temp 68.653 C | min freq 1000.2 MHz | throttled throttled=0x0
+=== 2026-12-31T08:03:04Z repeat 1 configs/T11_ad.json threads 1
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-081309_pi4b_fc-autoencoder-ad_litert_int8_t1_small-heatsink.json
+median 0.0561 ms | p95 0.0568 ms | 17637.739/s | n=1022434 | max temp 58.426 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T08:13:11Z repeat 1 configs/T11_ad.json threads 4
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-082026_pi4b_fc-autoencoder-ad_litert_int8_t4_small-heatsink.json
+median 0.1719 ms | p95 0.2341 ms | 5761.9724/s | n=341067 | max temp 61.348 C | min freq 900.2 MHz | throttled throttled=0x0
+=== 2026-12-31T08:20:27Z repeat 2 configs/T11_kws.json threads 1
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-082803_pi4b_ds-cnn-kws_litert_int8_t1_small-heatsink.json
+median 0.9139 ms | p95 0.9259 ms | 1089.2317/s | n=65186 | max temp 58.426 C | min freq 900.2 MHz | throttled throttled=0x0
+=== 2026-12-31T08:28:03Z repeat 2 configs/T11_kws.json threads 4
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-083319_pi4b_ds-cnn-kws_litert_int8_t4_small-heatsink.json
+median 0.4579 ms | p95 0.5193 ms | 2175.9353/s | n=129837 | max temp 66.218 C | min freq 700.2 MHz | throttled throttled=0x0
+=== 2026-12-31T08:33:19Z repeat 2 configs/T11_vww.json threads 1
+Idling 60s before the run...
+Idle done at 49.173 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-083955_pi4b_mobilenetv1-025-vww_litert_int8_t1_small-heatsink.json
+median 1.6924 ms | p95 1.7245 ms | 588.628/s | n=35236 | max temp 57.939 C | min freq 1000.3 MHz | throttled throttled=0x0
+=== 2026-12-31T08:39:55Z repeat 2 configs/T11_vww.json threads 4
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-084611_pi4b_mobilenetv1-025-vww_litert_int8_t4_small-heatsink.json
+median 1.1098 ms | p95 1.2432 ms | 899.3849/s | n=53635 | max temp 64.757 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T08:46:11Z repeat 2 configs/T11_ic.json threads 1
+Idling 60s before the run...
+Idle done at 49.173 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-084947_pi4b_resnet8-cifar10_litert_int8_t1_small-heatsink.json
+median 1.9382 ms | p95 1.9554 ms | 515.4194/s | n=30882 | max temp 55.991 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T08:49:47Z repeat 2 configs/T11_ic.json threads 4
+Idling 60s before the run...
+Idle done at 48.686 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-085148_pi4b_resnet8-cifar10_litert_int8_t4_small-heatsink.json
+median 0.7393 ms | p95 0.8148 ms | 1343.6226/s | n=80292 | max temp 64.757 C | min freq 800.2 MHz | throttled throttled=0x0
+=== 2026-12-31T08:51:48Z repeat 2 configs/T11_ad.json threads 1
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-085349_pi4b_fc-autoencoder-ad_litert_int8_t1_small-heatsink.json
+median 0.0562 ms | p95 0.0568 ms | 17639.3295/s | n=1022036 | max temp 56.965 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T08:53:50Z repeat 2 configs/T11_ad.json threads 4
+Idling 60s before the run...
+Idle done at 48.199 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-085551_pi4b_fc-autoencoder-ad_litert_int8_t4_small-heatsink.json
+median 0.1945 ms | p95 0.2665 ms | 5092.3348/s | n=301906 | max temp 58.426 C | min freq 900.2 MHz | throttled throttled=0x0
+=== 2026-12-31T08:55:51Z repeat 3 configs/T11_kws.json threads 1
+Idling 60s before the run...
+Idle done at 49.173 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-085752_pi4b_ds-cnn-kws_litert_int8_t1_small-heatsink.json
+median 0.9112 ms | p95 0.9245 ms | 1092.3472/s | n=65373 | max temp 53.556 C | min freq 900.2 MHz | throttled throttled=0x0
+=== 2026-12-31T08:57:52Z repeat 3 configs/T11_kws.json threads 4
+Idling 60s before the run...
+Idle done at 47.712 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-085953_pi4b_ds-cnn-kws_litert_int8_t4_small-heatsink.json
+median 0.4435 ms | p95 0.507 ms | 2241.2841/s | n=133689 | max temp 60.861 C | min freq 900.2 MHz | throttled throttled=0x0
+=== 2026-12-31T08:59:53Z repeat 3 configs/T11_vww.json threads 1
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-090154_pi4b_mobilenetv1-025-vww_litert_int8_t1_small-heatsink.json
+median 1.7127 ms | p95 1.744 ms | 581.0552/s | n=34783 | max temp 55.017 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T09:01:54Z repeat 3 configs/T11_vww.json threads 4
+Idling 60s before the run...
+Idle done at 48.199 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-090355_pi4b_mobilenetv1-025-vww_litert_int8_t4_small-heatsink.json
+median 1.0697 ms | p95 1.2052 ms | 931.0636/s | n=55578 | max temp 61.835 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T09:03:55Z repeat 3 configs/T11_ic.json threads 1
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-090601_pi4b_resnet8-cifar10_litert_int8_t1_small-heatsink.json
+median 1.938 ms | p95 1.9524 ms | 515.2809/s | n=30874 | max temp 55.991 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== 2026-12-31T09:06:01Z repeat 3 configs/T11_ic.json threads 4
+Idling 60s before the run...
+Idle done at 49.173 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-090802_pi4b_resnet8-cifar10_litert_int8_t4_small-heatsink.json
+median 0.7254 ms | p95 0.8086 ms | 1366.3084/s | n=81668 | max temp 66.218 C | min freq 1000.2 MHz | throttled throttled=0x0
+=== 2026-12-31T09:08:02Z repeat 3 configs/T11_ad.json threads 1
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-091013_pi4b_fc-autoencoder-ad_litert_int8_t1_small-heatsink.json
+median 0.056 ms | p95 0.0567 ms | 17652.9249/s | n=1023147 | max temp 57.939 C | min freq 700.2 MHz | throttled throttled=0x0
+=== 2026-12-31T09:10:14Z repeat 3 configs/T11_ad.json threads 4
+Idling 60s before the run...
+Idle done at 49.66 C (target 50 C, reached=True)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+Saved results/raw/20261231-091325_pi4b_fc-autoencoder-ad_litert_int8_t4_small-heatsink.json
+median 0.1824 ms | p95 0.2482 ms | 5452.6613/s | n=322877 | max temp 61.348 C | min freq 1500.3 MHz | throttled throttled=0x0
+=== MATRIX DONE 2026-12-31T09:13:26Z

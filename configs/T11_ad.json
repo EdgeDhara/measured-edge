@@ -1,0 +1,22 @@
+{
+  "test_id": "T11",
+  "board": "set-with--board",
+  "cooling": "set-with--cooling",
+  "ambient_c": null,
+  "idle_s": 60,
+  "idle_until_c": 50,
+  "idle_max_s": 600,
+  "warmup_iters": 20,
+  "min_iters": 200,
+  "min_seconds": 60,
+  "threads": 1,
+  "description": "Machine sound anomaly detection, 640 inputs (MLPerf Tiny reference model), INT8, batch 1.",
+  "model_name": "fc-autoencoder-ad",
+  "model_path": "models/tiny/ad.tflite",
+  "backend": "litert",
+  "precision": "int8",
+  "options": {},
+  "model_source": "github.com/mlcommons/tiny, benchmark/training/anomaly_detection/trained_models/ad01_int8.tflite (Apache-2.0)",
+  "model_sha256": "87cf24194ef93d1d9b11a591d805526b98008e351655d29883c825c9c106ba24",
+  "notes": "Same model file as the ESP32 test in esp32/. Timed from Python, so each time includes a few microseconds of call overhead."
+}

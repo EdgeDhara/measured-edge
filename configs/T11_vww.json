@@ -1,0 +1,22 @@
+{
+  "test_id": "T11",
+  "board": "set-with--board",
+  "cooling": "set-with--cooling",
+  "ambient_c": null,
+  "idle_s": 60,
+  "idle_until_c": 50,
+  "idle_max_s": 600,
+  "warmup_iters": 20,
+  "min_iters": 200,
+  "min_seconds": 60,
+  "threads": 1,
+  "description": "Person / no person, 96x96x3 input (MLPerf Tiny visual wake words reference model), INT8, batch 1.",
+  "model_name": "mobilenetv1-025-vww",
+  "model_path": "models/tiny/vww.tflite",
+  "backend": "litert",
+  "precision": "int8",
+  "options": {},
+  "model_source": "github.com/mlcommons/tiny, benchmark/training/visual_wake_words/trained_models/vww_96_int8.tflite (Apache-2.0)",
+  "model_sha256": "597a384c8c2c8a1276f04702f25013b7838f2f814f1ca7c174d295b73e3d6b7b",
+  "notes": "Same model file as the ESP32 test in esp32/. Timed from Python, so each time includes a few microseconds of call overhead."
+}

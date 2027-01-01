@@ -1,0 +1,22 @@
+{
+  "test_id": "T11",
+  "board": "set-with--board",
+  "cooling": "set-with--cooling",
+  "ambient_c": null,
+  "idle_s": 60,
+  "idle_until_c": 50,
+  "idle_max_s": 600,
+  "warmup_iters": 20,
+  "min_iters": 200,
+  "min_seconds": 60,
+  "threads": 1,
+  "description": "Image classification, 10 classes, 32x32x3 input (MLPerf Tiny reference model), INT8, batch 1.",
+  "model_name": "resnet8-cifar10",
+  "model_path": "models/tiny/ic.tflite",
+  "backend": "litert",
+  "precision": "int8",
+  "options": {},
+  "model_source": "github.com/mlcommons/tiny, benchmark/training/image_classification/trained_models/pretrainedResnet_quant.tflite (Apache-2.0)",
+  "model_sha256": "3c002613d1b2475eb51dd78dfb85a546c8ae658dee71cf6ade43b022fe205415",
+  "notes": "Same model file as the ESP32 test in esp32/. Timed from Python, so each time includes a few microseconds of call overhead."
+}

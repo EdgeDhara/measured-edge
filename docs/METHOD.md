@@ -16,6 +16,12 @@ The aim is that anyone with the same hardware can repeat a test and get a simila
 - Temperature, clock speed and power flags are sampled about every half second.
 - Settings are interleaved, so no setting always runs first.
 
+## On an ESP32
+- The same counts apply: 20 warm-up inferences, then at least 200 inferences and 60 seconds, 3 repeats, settings interleaved.
+- The chip times itself, around the inference call only, and the radios stay off.
+- We don't report temperature, because this chip has no calibrated sensor for it.
+- We compare the board's answers with a PC's on the same inputs before we use any speed.
+
 ## What we publish
 - The median of 3 runs, with p95 and the spread between runs.
 - "Cool start" (first 10% of a run) and "sustained" (second half), because small boards slow down as they heat up.

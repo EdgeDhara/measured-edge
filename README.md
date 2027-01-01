@@ -27,6 +27,19 @@ python scripts/summarise.py --test T01 --board pi4b --md
 python scripts/summarise.py --test T01 --board pi3b --md
 ```
 
+### Small models on an ESP32
+
+Four INT8 models from [MLPerf Tiny](https://github.com/mlcommons/tiny), one processor core, median time in ms. These use our own method and aren't official MLPerf results.
+
+| Model | ESP32 (240 MHz) | Raspberry Pi 4 | Raspberry Pi 5 |
+|---|---|---|---|
+| Keyword spotting (DS-CNN) | 20.9 | 0.91 | 0.13 |
+| Person detection (MobileNetV1 0.25) | 80.2 | 1.69 | 0.36 |
+| Image classification (ResNet-8) | 113.9 | 1.94 | 0.27 |
+| Machine sound anomaly (autoencoder) | 34.6 | 0.056 | 0.012 |
+
+Code and instructions are in [`esp32/`](esp32/).
+
 ## Run it on your Raspberry Pi
 
 You need 64-bit Raspberry Pi OS. Copy or clone this repository to the Pi, then:
